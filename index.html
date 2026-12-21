@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISMS 資安小鎮｜ISO 27001 一次考過</title>
+<meta name="description" content="ISO/IEC 27001:2022 互動備考：2D 資安小鎮地圖、每日 20 題、模擬考、錯題本。">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🛡️ <b>ISMS 資安小鎮</b><span>ISO/IEC 27001:2022 一次考過</span></div>
+  <nav class="tabs" role="tablist">
+    <button data-view="map" class="active">🗺 小鎮地圖</button>
+    <button data-view="daily">📅 每日 20 題</button>
+    <button data-view="mock">⏱ 模擬考</button>
+    <button data-view="review">📕 錯題本</button>
+    <button data-view="annex">📋 附錄 A</button>
+    <button data-view="stats">📈 進度</button>
+  </nav>
+  <div class="tools">
+    <div class="search"><input id="gq" placeholder="查名詞：SoA、改正、追查稽核…" autocomplete="off"><div id="gres" class="gres"></div></div>
+    <div class="countdown" id="countdown" title="點擊設定考試日期"></div>
+  </div>
+</header>
+
+<main>
+  <section id="view-map" class="view active">
+    <div class="mapwrap">
+      <svg id="map" viewBox="0 0 1300 800" aria-label="資安小鎮地圖"></svg>
+      <div class="legend">
+        <span><i style="background:#e6e1d6"></i>未練習</span><span><i style="background:#f2b84b"></i>練習中</span><span><i style="background:#4caf7a"></i>正確率 ≥ 80%</span>
+      </div>
+      <div class="hint">點建築進入單元 ・ 順著道路 1→14 學習（PDCA 順序）</div>
+    </div>
+    <aside id="panel" class="panel" hidden></aside>
+  </section>
+
+  <section id="view-daily" class="view"></section>
+  <section id="view-mock" class="view"></section>
+  <section id="view-review" class="view"></section>
+  <section id="view-annex" class="view"></section>
+  <section id="view-stats" class="view"></section>
+  <section id="view-quiz" class="view"></section>
+</main>
+
+<div id="modal" class="modal" hidden><div class="modal-box" id="modalBox"></div></div>
+
+<script src="js/data/units.js"></script>
+<script src="js/data/controls.js"></script>
+<script src="js/data/glossary.js"></script>
+<script src="js/data/questions1.js"></script>
+<script src="js/data/questions2.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
